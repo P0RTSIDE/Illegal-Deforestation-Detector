@@ -117,8 +117,8 @@ export default function MethodologyPage() {
             The satellite photo shows how the land looks now. The colored shapes
             do not. A pixel is tagged only if it had tree cover and then lost
             that canopy in 2019 to 2023. This study area is wet tropical forest,
-            so yellow or tan ground is usually exposed soil, pasture, or a road,
-            not a naturally dry climate. An older clearing can look bare and
+            so yellow or tan ground is usually exposed soil, pasture, or a road.
+            An older clearing can look bare and
             bright and still stay untagged if the trees came down before 2019.
             A newer clearing can look mottled brown and slightly green as grass
             grows back, and still be tagged because the forest loss happened
@@ -227,7 +227,7 @@ export default function MethodologyPage() {
             logging pressure. Detections are clipped to National Park Service
             boundary polygons. These parks are not in Brazilian permit
             registries, so the map treats vegetation loss inside a protected
-            boundary as the signal, not a permit match.
+            boundary as the signal.
           </p>
         </section>
 
@@ -345,10 +345,10 @@ export default function MethodologyPage() {
 
         <div className="disclaimer">
           <strong>Limits of this map:</strong> This is a heuristic flagging
-          system based on public data completeness, not a legal determination.
-          Concession registries are often outdated or incomplete. &quot;Outside a
-          concession&quot; means not accounted for in available public records,
-          not proven illegality. Yellow or dry-looking ground without a shape
+          system based on public data completeness. Concession registries are
+          often outdated or incomplete. &quot;Outside a concession&quot; means
+          the clearing is unaccounted for in available public records. Yellow
+          or dry-looking ground without a shape
           often predates the 2019 to 2023 window. 10 m Sentinel-2 resolution
           misses small-scale clearings; cloud cover creates temporal gaps;
           garimpo sites frequently lack formal polygons. No field verification

@@ -4,7 +4,7 @@ Pairs satellite change detection with public concession records to flag land cle
 
 Live dashboard: [illegal-deforestation-detector.vercel.app](https://illegal-deforestation-detector.vercel.app/).
 
-Flags are heuristic and depend on incomplete public records. A clearing outside a concession boundary means it is not accounted for in the registries used here. It is not a legal finding. Details are in `data/DATA_NOTES.md`.
+Flags are heuristic and depend on incomplete public records. A clearing outside a concession boundary means it is unaccounted for in the registries used here. Details are in `data/DATA_NOTES.md`.
 
 ## Study area
 
@@ -93,7 +93,7 @@ Download steps and licensing: `data/DATA_NOTES.md`.
 
 - 10 m Sentinel-2 misses clearings smaller than about half a hectare. The vector step also drops patches under its hectare floor.
 - Cloud cover in the Amazon leaves gaps in the composite years.
-- Concession registries are incomplete. Informal mining is often unregistered, so "no permit found" is not proof of illegality.
+- Concession registries are incomplete. Informal mining is often unregistered, so "no permit found" means the clearing is missing from the registries used here.
 - Hansen labels are 30 m and are a different product from the 10 m Sentinel-2 mask.
 - There is no field check in this version.
 

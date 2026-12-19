@@ -183,7 +183,7 @@ Each detected change polygon is classified heuristically against **mining** (ANM
 
 Additional output field: `matched_permit_type` = `mining`, `logging`, `mining+logging`, or `none`.
 
-**This is not a legal determination.** Public concession registries are incomplete and often stale. GFW logging coverage for Brazil may lag IBAMA SINAFLOR. Flagged sites mean "not accounted for in available public records," not proven illegality.
+**This is a research flag.** Public concession registries are incomplete and often stale. GFW logging coverage for Brazil may lag IBAMA SINAFLOR. Flagged sites mean the clearing is unaccounted for in available public records.
 
 ---
 

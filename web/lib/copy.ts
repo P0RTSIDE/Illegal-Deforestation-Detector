@@ -19,7 +19,7 @@ export const STATUS_DESCRIPTIONS: Record<PermitStatus, string> = {
   likely_exceeding_permit:
     "The clearing overlaps a registered mining or logging permit, but the cleared area or timing may go beyond what the permit allows.",
   likely_permitted:
-    "The clearing overlaps an active mining or logging permit in public records. This is still not proof of full legal compliance.",
+    "The clearing overlaps an active mining or logging permit in public records. The match uses the public permit polygon and dates.",
   unknown:
     "Vegetation loss was detected, but permit records are incomplete, outdated, or ambiguous for this location.",
 };
@@ -124,7 +124,7 @@ export function buildSitePopup(props: PopupFields): string {
       ${notes ? `<p class="site-popup-notes"><strong>Notes:</strong> ${notes}</p>` : ""}
       <p class="site-popup-sources-title"><strong>Where this comes from</strong></p>
       <ul class="site-popup-sources">${sourceLinks}</ul>
-      <p class="site-popup-fine-print">Flags use public satellite imagery plus mining and logging permit databases. They are not proof of a crime or a final legal finding.</p>
+      <p class="site-popup-fine-print">Flags use public satellite imagery plus mining and logging permit databases. They are research hints from those records.</p>
     </div>
   `;
 }
@@ -145,14 +145,14 @@ export function buildParkClearingPopup(props: ParkClearingProperties): string {
     <div class="site-popup">
       <strong class="site-popup-title">${name}</strong>
       <p class="site-popup-status"><span class="site-popup-tag">Clearing in a protected park</span></p>
-      <p class="site-popup-text">Satellite data shows tree-cover loss here. Mining and logging are generally prohibited inside this protected area. Loss can also come from fire, insects, or other disturbance, so this is a starting point, not a finding.</p>
+      <p class="site-popup-text">Satellite data shows tree-cover loss here. Mining and logging are generally prohibited inside this protected area. Loss can also come from fire, insects, or other disturbance, so this is a starting point for review.</p>
       <ul class="site-popup-facts">
         <li><strong>Location:</strong> ${location}</li>
         <li><strong>Cleared area:</strong> ${area}</li>
         <li><strong>Change detected around:</strong> ${year}</li>
         <li><strong>Detection method:</strong> Hansen tree-cover loss, 2019 to 2023</li>
       </ul>
-      <p class="site-popup-fine-print">Detected clearings are automated hints from satellite imagery. They are not proof of illegal activity and have not been verified on the ground.</p>
+      <p class="site-popup-fine-print">Detected clearings are automated hints from satellite imagery. Field checks have not been done.</p>
     </div>
   `;
 }

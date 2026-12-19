@@ -80,9 +80,9 @@ export default function Dashboard({
       <aside className="callout callout-warn" aria-label="How to read bare ground">
         <p className="callout-label">Why some yellow or dry ground is not tagged</p>
         <p>
-          Bare, tan, or yellow ground is not a flag by itself. This region is
-          wet tropical forest. Bright soil usually means pasture, a road, or an
-          older clearing, not a dry climate. Shapes mark tree cover that was
+          Bare, tan, or yellow ground stays untagged unless tree cover was lost.
+          This region is wet tropical forest. Bright soil usually means pasture,
+          a road, or an older clearing. Shapes mark tree cover that was
           lost between {summary.before_year} and {summary.after_year}. Land
           cleared before {summary.before_year} can look more barren than a
           newer grassy patch and still stay untagged.
@@ -117,11 +117,10 @@ export default function Dashboard({
             </p>
           </div>
           <div>
-            <h3>What this is not</h3>
+            <h3>How to read a flag</h3>
             <p>
-              This tool does not prove illegal activity. It highlights clearings
-              that are not explained by available public permit records, or that
-              may not match those records.
+              The map highlights clearings that lack a matching public permit
+              record, or that may differ from those records.
             </p>
           </div>
         </div>
@@ -321,10 +320,9 @@ export default function Dashboard({
       <div className="disclaimer">
         <strong>Limits of this map:</strong> Flagged areas are automated hints
         from satellite imagery and incomplete public permit records. They are
-        not legal findings and have not been verified on the ground. Yellow or
-        dry-looking ground without a shape is often older clearing or a road,
-        not a missed detection from {summary.before_year} to{" "}
-        {summary.after_year}. Small clearings and informal mining sites are
+        research hints and have not been verified on the ground. Yellow or
+        dry-looking ground without a shape is often older clearing or a road
+        from before {summary.before_year}. Small clearings and informal mining sites are
         easy to miss.
       </div>
 
