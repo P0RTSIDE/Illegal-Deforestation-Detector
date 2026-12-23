@@ -1,6 +1,6 @@
 # Clearing and Permit Map
 
-Pairs satellite change detection with public concession records to flag land clearing that does not match an available mining or logging permit. The pilot area is the Brazilian Amazon. A second mode looks for vegetation loss inside US national park boundaries.
+Pairs satellite change detection with public concession records to flag land clearing that sits outside available mining or logging permits. The pilot area is the Brazilian Amazon. A second mode looks for vegetation loss inside US national park boundaries.
 
 Live dashboard: [illegal-deforestation-detector.vercel.app](https://illegal-deforestation-detector.vercel.app/).
 

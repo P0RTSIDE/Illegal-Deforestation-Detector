@@ -134,9 +134,9 @@ export default function MethodologyPage() {
               Hansen Global Forest Change
             </a>{" "}
             tree-cover loss. Validation
-            uses a <strong>spatial hold-out region</strong>, not random pixel
-            splits. Spatial autocorrelation makes random splits misleadingly
-            optimistic for geospatial data.
+            uses a <strong>spatial hold-out region</strong>. Spatial
+            autocorrelation makes random pixel splits misleadingly optimistic
+            for geospatial data.
           </p>
           <p>
             Metrics reported for both approaches: IoU and F1, with discussion of

@@ -61,7 +61,7 @@ export default function Dashboard({
         <p>
           Satellite data flags vegetation loss in Southern Pará, then each
           patch is checked against public mining and logging permit records.
-          Colored shapes are research flags, not court rulings. Click any shape
+          Colored shapes are research flags from satellite and permit records. Click any shape
           for details and sources.
         </p>
         <div className="badge-row">
